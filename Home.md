@@ -6,4 +6,4 @@ Image in wiki repository:
 
 Image in code repository:
 
-[[https://github.com/alejandrobodas/wikitests/wikiimages/ellipse.png|alt=ellipse]]
+[[https://github.com/alejandrobodas/wikitests/blob/master/wikiimages/ellipse.png|alt=ellipse]]
