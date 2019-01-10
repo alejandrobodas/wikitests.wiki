@@ -11,3 +11,5 @@ Image in code repository:
 File in wiki repository:
 
 [Equations](files/equation.pdf "Equations.")
+
+Visit this wiki to learn about [future developments](Future-developments.md)
