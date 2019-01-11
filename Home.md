@@ -12,4 +12,4 @@ File in wiki repository:
 
 [Equations](files/equation.pdf "Equations.")
 
-Visit this wiki to learn about [future developments](Future-developments.md)
+Visit this wiki to learn about [future developments](https://github.com/alejandrobodas/wikitests/wiki/Future-developments)
