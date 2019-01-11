@@ -26,7 +26,7 @@ Commit changes: git commit -a -m 'Added section [issue 1]'
 
 Fake pull request: git request-pull -p  master ./
 
-git push
+git push --set-upstream origin issue1
 
 git checkout master
 
