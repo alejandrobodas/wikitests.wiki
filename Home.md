@@ -13,3 +13,16 @@ File in wiki repository:
 [Equations](files/equation.pdf "Equations.")
 
 Visit this wiki to learn about [future developments](https://github.com/alejandrobodas/wikitests/wiki/Future-developments)
+
+# Contributing to the Wiki repository
+
+Create branch: git branch issue1
+
+Switch to branch: git checkout issue1
+
+Make changes.
+
+Commit changes: git commit -a -m 'Added section [issue 1]'
+
+Switch to master: git checkout master
+
