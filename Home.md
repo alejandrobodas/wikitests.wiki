@@ -26,7 +26,7 @@ Commit changes: git commit -a -m 'Added section [issue 1]'
 
 Fake pull request: git request-pull -p  master ./
 
-git push issue1
+git push
 
 git checkout master
 
