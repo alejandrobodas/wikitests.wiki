@@ -24,5 +24,10 @@ Make changes.
 
 Commit changes: git commit -a -m 'Added section [issue 1]'
 
-Switch to master: git checkout master
+Fake pull request: git request-pull -p  master ./
 
+git push issue1
+
+git checkout master
+
+git merge -m "Merge issue1." issue1
